@@ -1,0 +1,5 @@
+{
+  "name": "3D Magical Particle Christmas Tree",
+  "description": "An immersive 3D Christmas experience featuring a particle-based tree, animated gifts, falling snow, and magical aura rings built with Three.js and React.",
+  "requestFramePermissions": []
+}
